@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App support and privacy</title>
+<style>
+:root{--ink:#182e28;--accent:#0b493a;--paper:#f9faf4;--soft:#e7f4da;--line:#d3dfd6;--muted:#435e54;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.64 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;-webkit-text-size-adjust:100%}
+body.dayposy{--ink:#322343;--accent:#57349b;--soft:#f0e7ff;--paper:#fffaf5;--muted:#655371;--line:#e3d8e7}
+main{width:min(100% - 2.25rem,48rem);margin:0 auto;padding:1.4rem 0 3rem}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:.08em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:.16em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+nav,footer,.pair{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1.2rem}
+nav,footer{font-size:.94rem;color:var(--muted)}
+nav{padding-bottom:1rem;border-bottom:1px solid var(--line)}
+nav a,footer a,.pair a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+nav .label,footer span{margin-left:auto}
+.label{display:inline-block;font-weight:650;color:var(--accent);font-size:.875rem}
+header{display:flex;align-items:center;gap:1.5rem;padding:2.65rem 0 1.9rem}
+header img,article img{width:5rem;height:5rem;border-radius:23%;box-shadow:0 5px 15px #1d141912;flex:none}
+h1,h2,p{margin:0}
+h1{font:500 clamp(2.4rem,6vw,3.6rem)/1.14 ui-serif,Georgia,serif;letter-spacing:-.035em;overflow-wrap:anywhere}
+h2{font-size:1.35rem;line-height:1.28;letter-spacing:-.023em;color:var(--ink);text-wrap:balance}
+header p{font-weight:700;color:var(--accent);margin-bottom:.1rem}
+section{padding:1.4rem 0;border-top:1px solid var(--line)}
+section p,.spot p{margin-top:.55rem}
+.spot{background:var(--soft);border-radius:1.15rem;padding:1.45rem 1.55rem;margin:0 0 .7rem}
+.spot+section{border-top:0}
+section p,li{max-width:68ch}
+ol{padding-left:1.45rem;margin:.8rem 0 0}
+li+li{margin-top:.45rem}
+li::marker{color:var(--accent);font-weight:650}
+footer{border-top:1px solid var(--line);margin-top:.9rem;padding-top:1rem}
+article{border-radius:1.4rem;padding:1.6rem;background:var(--soft);display:grid;grid-template-columns:auto 1fr;gap:1.4rem;margin-top:1.25rem}
+article p{margin:.45rem 0;color:var(--muted)}
+article h2{font:600 2rem/1.1 ui-serif,Georgia,serif}
+article.violet{--soft:#f0e7ff;--ink:#322343;--accent:#57349b;--muted:#574964}
+@media(max-width:32rem){main{padding-top:.8rem}header{gap:1rem;padding:1.9rem 0 1.35rem}header img,article img{width:3.7rem;height:3.7rem}nav .label,footer span{margin-left:0;width:100%}article{display:block;padding:1.25rem}article img{margin-bottom:.4rem}.spot{padding:1.1rem 1.2rem}h1{font-size:2rem}body{font-size:1rem}}
+</style>
+</head>
+<body><main>
+<header><div><h1>App support and privacy</h1></div></header>
+<article><img src="spendsprig/icon.png" alt="" width="80" height="80"><div><h2>SpendSprig</h2><div class="pair"><a href="spendsprig/support.html" aria-label="SpendSprig support">Support</a><a href="spendsprig/privacy.html" aria-label="SpendSprig privacy policy">Privacy policy</a></div></div></article>
+<article class="violet"><img src="dayposy/icon.png" alt="" width="80" height="80"><div><h2>DayPosy</h2><div class="pair"><a href="dayposy/support.html" aria-label="DayPosy support">Support</a><a href="dayposy/privacy.html" aria-label="DayPosy privacy policy">Privacy policy</a></div></div></article>
+</main></body></html>
